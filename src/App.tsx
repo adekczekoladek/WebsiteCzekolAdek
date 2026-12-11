@@ -31,6 +31,39 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-bg text-[#F2F2F2]">
+      {/* Najlepsza inwestycja z najwyższym ROI */}
+      <div className="w-full border-b border-line bg-surface">
+        <div className="mx-auto flex max-w-[1280px] flex-col items-start justify-between gap-2.5 px-4 py-2.5 sm:flex-row sm:items-center sm:px-6">
+          <div className="flex flex-wrap items-center gap-2.5">
+            <span className="border border-emerald-500/40 bg-emerald-500/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-400">
+              ROI: +∞%
+            </span>
+            <span className="text-xs font-semibold tracking-tight text-white sm:text-sm">
+              Najlepsza inwestycja z najwyższym ROI
+            </span>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 font-mono text-[11px]">
+            <a
+              href="https://www.siepomaga.pl/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-line bg-bg px-3 py-1 text-[#E5E5E5] transition-colors hover:border-emerald-500/60 hover:text-emerald-400"
+            >
+              Siepomaga ↗
+            </a>
+            <a
+              href="https://www.dkms.pl/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-line bg-bg px-3 py-1 text-[#E5E5E5] transition-colors hover:border-emerald-500/60 hover:text-emerald-400"
+            >
+              DKMS ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
       <Navbar />
 
       <main className="mx-auto max-w-[1280px] px-4 sm:px-6">
