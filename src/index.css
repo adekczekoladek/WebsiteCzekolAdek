@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #090909;
+    color: #f2f2f2;
+  }
+
+  .num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom ostre suwaki bez domyślnego niebieskiego z przeglądarki */
+input[type='range'].terminal-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: #2b2b2b;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].terminal-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 18px;
+  background: #f2f2f2;
+  border: 1px solid #090909;
+  cursor: ew-resize;
+  transition: transform 0.1s ease, background-color 0.1s ease;
+}
+
+input[type='range'].terminal-slider::-webkit-slider-thumb:hover {
+  background: #ffffff;
+  transform: scaleY(1.1);
+}
+
+input[type='range'].terminal-slider::-moz-range-thumb {
+  width: 14px;
+  height: 18px;
+  background: #f2f2f2;
+  border: 1px solid #090909;
+  border-radius: 0;
+  cursor: ew-resize;
+}
+
+/* Ukrycie strzałek w input type="number" */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
